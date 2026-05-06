@@ -17,7 +17,7 @@ Supports BBVA (Excel and PDF) and Revolut. Comes with a CLI wrapper and a simple
 Requires [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/your-username/actual-budget-helpers
+git clone https://github.com/vadim6/actual-budget-helpers
 cd actual-budget-helpers
 ```
 
